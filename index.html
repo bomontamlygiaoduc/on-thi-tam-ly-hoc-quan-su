@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Ôn thi trắc nghiệm – Bài 4: Thuộc tính tâm lý của nhân cách quân nhân</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@600;700;800&family=Noto+Serif:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f7fc;--grid:rgba(37,99,235,.08);--card:#fff;--ink:#0f172a;--mute:#475569;--edge:#0f172a;--blue:#2563eb;--blue-d:#1d4ed8;--bluebg:#eaf2ff;--org:#f97316;--org-d:#ea580c;--orgbg:#fff1e3;--ok:#15803d;--okbg:#dcfce7;--no:#dc2626;--nobg:#fee2e2;--pt:#fff;--green:#16a34a;--green-d:#15803d;--greenbg:#e3f8ea;--pur:#8b5cf6;--pur-d:#6d28d9;--purbg:#f0eaff;--pink:#ec4899;--pink-d:#be185d;--pinkbg:#ffe6f2;--yel:#facc15;--yel-d:#a16207;--yelbg:#fff6c9;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1324;--grid:rgba(120,160,255,.08);--card:#121d36;--ink:#eef3ff;--mute:#a8b6d3;--edge:#8fa8e0;--blue:#5b93ff;--blue-d:#7fa9ff;--bluebg:#14264d;--org:#ff9a4d;--org-d:#ffa464;--orgbg:#3a2412;--ok:#4ade80;--okbg:#10331f;--no:#ff8a8a;--nobg:#3d1a1a;--pt:#0b1324;--green:#4ade80;--green-d:#6ee7a0;--greenbg:#0f3322;--pur:#a78bfa;--pur-d:#c4b5fd;--purbg:#2a1f4d;--pink:#f472b6;--pink-d:#f9a8d4;--pinkbg:#431a2f;--yel:#fde047;--yel-d:#fde68a;--yelbg:#3d3410}}
+:root[data-theme="dark"]{--bg:#0b1324;--grid:rgba(120,160,255,.08);--card:#121d36;--ink:#eef3ff;--mute:#a8b6d3;--edge:#8fa8e0;--blue:#5b93ff;--blue-d:#7fa9ff;--bluebg:#14264d;--org:#ff9a4d;--org-d:#ffa464;--orgbg:#3a2412;--ok:#4ade80;--okbg:#10331f;--no:#ff8a8a;--nobg:#3d1a1a;--pt:#0b1324;--green:#4ade80;--green-d:#6ee7a0;--greenbg:#0f3322;--pur:#a78bfa;--pur-d:#c4b5fd;--purbg:#2a1f4d;--pink:#f472b6;--pink-d:#f9a8d4;--pinkbg:#431a2f;--yel:#fde047;--yel-d:#fde68a;--yelbg:#3d3410}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background-color:var(--bg);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:26px 26px;color:var(--ink);font-family:"Noto Serif","Times New Roman",Georgia,serif;line-height:1.5;font-size:15px}
+.wrap{max-width:720px;margin:0 auto;padding:18px 14px 44px}
+b,h1,.pill,.go,.tab,.num{font-family:"Be Vietnam Pro","Segoe UI",system-ui,sans-serif}
+button{font:inherit;color:inherit;cursor:pointer}
+.b{--c:var(--blue);--cbg:var(--bluebg);--cd:var(--blue-d)}
+.o{--c:var(--org);--cbg:var(--orgbg);--cd:var(--org-d)}
+.g{--c:var(--green);--cbg:var(--greenbg);--cd:var(--green-d)}
+.p{--c:var(--pur);--cbg:var(--purbg);--cd:var(--pur-d)}
+.r{--c:var(--pink);--cbg:var(--pinkbg);--cd:var(--pink-d)}
+.y{--c:var(--yel);--cbg:var(--yelbg);--cd:var(--yel-d)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:12px}
+.banner .chips .pill{position:static;transform:none;font-size:.66rem;padding:6px 10px;box-shadow:0 2px 0 var(--edge)}
+.pill{display:inline-block;background:var(--cd,var(--blue-d));color:var(--pt);font-weight:800;font-size:.66rem;line-height:1;padding:5px 11px;border-radius:99px}
+.banner{position:relative;background:var(--card);border:3px solid var(--edge);border-radius:20px;box-shadow:0 7px 0 var(--edge);padding:28px 14px 16px;text-align:center;margin:12px 0 22px}
+.banner .pill{position:absolute;top:-12px;left:50%;transform:translateX(-50%);white-space:nowrap;padding:6px 14px;font-size:.7rem}
+h1{margin:0;font-weight:800;font-size:clamp(1.15rem,5.4vw,1.7rem);line-height:1.2}
+h1 em{font-style:normal;color:var(--org-d)}
+.sub{margin:6px 0 0;color:var(--mute);font-size:.85rem}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 8px}
+.tab{background:var(--pur-d);color:var(--pt);border:2.5px solid var(--edge);border-radius:99px;padding:8px 16px;font-weight:800;font-size:.85rem;white-space:nowrap;box-shadow:0 3px 0 var(--edge)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:10px 0 14px}
+.stat{background:var(--cbg);border:2.5px solid var(--c);border-radius:16px;box-shadow:0 4px 0 var(--c);padding:10px 4px;text-align:center}
+.stat i{display:block;font-style:normal;font-size:1.2rem}
+.stat b{display:block;font-size:1.5rem;font-weight:800;color:var(--cd);line-height:1.15}
+.stat span{font-size:.7rem;color:var(--mute)}
+.bar{height:14px;background:var(--card);border:2.5px solid var(--edge);border-radius:99px;overflow:hidden;margin-bottom:18px}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--blue),var(--pur),var(--pink),var(--org),var(--yel));transition:width .3s}
+.modes{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.mode{display:flex;align-items:center;gap:9px;text-align:left;background:var(--cbg);border:2.5px solid var(--c);border-radius:16px;box-shadow:0 4px 0 var(--c);padding:10px}
+.mode b{display:block;font-size:.84rem;font-weight:800;line-height:1.2}
+.mode small{display:block;font-size:.7rem;color:var(--mute)}
+.tile{flex:none;display:grid;place-items:center;width:40px;height:40px;background:var(--card);border:2.5px solid var(--c);border-radius:12px;font-size:1.25rem}
+.mode.on{background:var(--c);transform:translateY(3px);box-shadow:0 1px 0 var(--c)}
+.mode.on b{color:var(--pt)}.mode.on small{color:var(--pt);opacity:.9}
+.panel{background:var(--card);border:3px solid var(--edge);border-radius:20px;box-shadow:0 6px 0 var(--edge);padding:16px;margin-top:20px}
+.meta{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:.8rem;color:var(--mute);margin-bottom:10px}
+.hint{font-size:.85rem;color:var(--mute);margin:0 0 12px}
+.tc{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:var(--cbg);border:2.5px solid var(--c);border-radius:16px;box-shadow:0 4px 0 var(--c);padding:12px;margin-bottom:12px}
+.tc:last-child{margin-bottom:0}
+.tc .tile{width:46px;height:46px;font-size:1.5rem}
+.tc b{display:block;font-size:.95rem;font-weight:800;line-height:1.25}
+.tc small{display:block;font-size:.78rem;color:var(--mute);margin-top:2px}
+.tc .pill{margin-left:auto;flex:none}
+.q{font-family:"Be Vietnam Pro","Segoe UI",system-ui,sans-serif;font-weight:700;font-size:1.05rem;line-height:1.4;margin:0 0 12px}
+.opt{display:flex;gap:10px;align-items:flex-start;width:100%;text-align:left;background:var(--card);border:2.5px solid var(--edge);border-radius:14px;padding:10px 12px;margin-bottom:10px;box-shadow:0 3px 0 var(--edge)}
+.opt:disabled{cursor:default;box-shadow:none;transform:translateY(3px)}
+.lt{flex:none;display:grid;place-items:center;width:30px;height:30px;background:var(--cbg);border:2px solid var(--c);border-radius:9px;font-family:"Be Vietnam Pro",sans-serif;font-weight:800;font-size:.8rem}
+.opt.ok{background:var(--okbg);border-color:var(--ok)}
+.opt.no{background:var(--nobg);border-color:var(--no)}
+.exp{margin-top:6px;padding:12px;border:2.5px solid var(--org-d);border-radius:14px;background:var(--orgbg)}
+.exp b{display:block;font-weight:800;font-size:.92rem;margin-bottom:6px}
+.exp.good b{color:var(--ok)}.exp.bad b{color:var(--no)}
+.exp p{margin:8px 0 0;font-size:.9rem}
+.go{display:block;width:100%;margin-top:14px;background:var(--org-d);color:var(--pt);border:2.5px solid var(--edge);border-radius:14px;box-shadow:0 4px 0 var(--edge);padding:12px;font-weight:800;font-size:.95rem}
+.go:active{transform:translateY(3px);box-shadow:0 1px 0 var(--edge)}
+.go.alt{background:var(--card);color:var(--ink)}
+.empty{text-align:center;color:var(--mute);padding:18px 6px}
+.res{text-align:center}.res .big{font-size:3rem}.res .num{display:block;font-size:2.4rem;font-weight:800;color:var(--org-d)}
+.li{border-top:2px dashed var(--edge);padding:10px 0;font-size:.9rem}
+.li:first-of-type{border-top:0}
+.li summary{font-weight:600;cursor:pointer}
+.li small{display:block;color:var(--mute)}
+.li em{font-style:normal;color:var(--ok);font-weight:600}
+.li .pill{margin-left:6px;font-size:.6rem}
+.reset{background:none;border:0;color:var(--mute);text-decoration:underline;font-size:.8rem;margin:20px auto 0;display:block}
+button:focus-visible{outline:3px solid var(--org);outline-offset:2px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="banner"><span class="pill p">ÔN THI TRẮC NGHIỆM</span>
+    <h1>BÀI 4 — <em>THUỘC TÍNH TÂM LÝ</em></h1><p class="sub">Các thuộc tính tâm lý cơ bản của nhân cách quân nhân · từ bài giảng và slide Bài 4</p><div class="chips"><span class="pill b">🧭 XU HƯỚNG</span><span class="pill r">💎 TÍNH CÁCH</span><span class="pill y">🌡️ KHÍ CHẤT</span><span class="pill g">🚀 NĂNG LỰC</span></div></div>
+  <div class="tabs" id="subjects"></div>
+  <div class="stats">
+    <div class="stat g"><i>✅</i><b id="sDone">0</b><span>Số câu đã làm</span></div>
+    <div class="stat o"><i>🎯</i><b id="sRate">0%</b><span>Tỷ lệ đúng</span></div>
+    <div class="stat r"><i>🔁</i><b id="sWrong">0</b><span>Câu cần ôn lại</span></div>
+  </div>
+  <div class="bar"><i id="prog"></i></div>
+  <div class="modes" id="modes"></div>
+  <div id="view"></div>
+  <button class="reset" id="reset">Xóa toàn bộ tiến độ</button>
+</div>
+<script>
+// ===== NGÂN HÀNG CÂU HỎI BÀI 4 (câu hỏi sinh từ bảng kiến thức; đáp án nhiễu lấy từ cùng chủ đề hoặc ghi sẵn) =====
+var DATA={"Tâm lý học quân sự":{topics:["Xu hướng nhân cách", "Tính cách", "Khí chất", "Năng lực"],q:[]}};
+var FACTS={"Xu hướng nhân cách": [["Xu hướng nhân cách quân nhân là gì?", "Chiều hướng của các hoạt động sống cơ bản, cấu thành từ động cơ bền vững và mục đích quan trọng nhất", "Định hướng, thúc đẩy quân nhân tích cực hoạt động để thỏa mãn nhu cầu."], ["Xu hướng được cấu thành bởi hai thành tố nào?", "Động cơ và mục đích", "Đây là hai yếu tố cơ bản cấu thành xu hướng nhân cách."], ["Vai trò của xu hướng trong đời sống quân nhân là gì?", "Chủ đạo, quyết định đường hướng căn bản của cuộc đời, chi phối suy nghĩ và hành động", "Đồng thời điều chỉnh các trạng thái tâm lý khác."], ["Theo tính chất, nội dung động cơ và mục đích, xu hướng chia làm mấy loại?", "Ba loại", "Chính trị - đạo đức, nghề nghiệp quân sự và sinh hoạt.", "Hai loại;Bốn loại;Năm loại"], ["Xu hướng chính trị - đạo đức biểu hiện ở:", "Thái độ, hành động tích cực cống hiến cho ngành KTHKQS, sự nghiệp cách mạng của Đảng và hạnh phúc nhân dân", "Là hệ thống động cơ, mục đích phấn đấu trưởng thành về chính trị, đạo đức."], ["Xu hướng nghề nghiệp quân sự biểu hiện ở:", "Mong muốn hoàn thành tốt nhiệm vụ, yêu mến, hứng thú, say mê hoạt động nghề nghiệp KTHKQS", "Thúc đẩy, định hướng hoạt động nghề nghiệp."], ["Xu hướng sinh hoạt thể hiện qua điều gì?", "Hứng thú, khuynh hướng, đam mê với thể thao, văn hóa, nghệ thuật, giải trí", "Là chiều hướng chung của đời sống vật chất, tinh thần hằng ngày."], ["Các loại xu hướng có quan hệ với nhau như thế nào?", "Vị trí khác nhau nhưng tác động lẫn nhau, cùng chi phối hành vi hằng ngày", "Chi phối theo những chiều hướng nhất định."], ["Động cơ là gì?", "Cái được quân nhân phản ánh, thành lực thúc đẩy bên trong, định hướng hoạt động vào đối tượng để thỏa mãn nhu cầu", "Là một trong hai thành tố của xu hướng."], ["Nguồn gốc khách quan của xu hướng nhân cách là gì?", "Nhu cầu", "Nhu cầu gặp đối tượng có thể thỏa mãn thì chuyển hóa thành động cơ."], ["Khi nào nhu cầu trở thành động cơ?", "Khi con người gặp được đối tượng có thể thỏa mãn nhu cầu", "Lúc đó nhu cầu thúc đẩy họ hoạt động."], ["Động cơ nào mới là thành tố cơ bản của xu hướng?", "Động cơ phức tạp", "Vì nó quyết định ý nghĩa xã hội của hành vi, hoạt động."], ["Hứng thú là gì?", "Động cơ nảy sinh từ ý nghĩa và sự hấp dẫn của đối tượng, kèm rung động xúc cảm", "Mang lại khoái cảm, có sức lôi cuốn đối với cá nhân."], ["Khuynh hướng là gì?", "Sự thúc đẩy có ý thức, định hướng thường xuyên nỗ lực vào một lĩnh vực nghề nghiệp thỏa mãn nhu cầu", "Ví dụ lĩnh vực nghề nghiệp KTHKQS."], ["Lý tưởng là gì?", "Hình mẫu về nhân cách hay đối tượng hoàn hảo, hấp dẫn, thúc đẩy quân nhân vươn tới", "Có sức lôi cuốn mạnh mẽ."], ["Niềm tin là gì?", "Trình độ cao nhất, phức tạp nhất của thế giới quan, hòa quyện quan điểm vững chắc, tình cảm sâu sắc, ý chí mãnh liệt", "Là hình thức tồn tại cao nhất của động cơ."], ["Mục đích là gì?", "Biểu tượng chủ quan về kết quả cần đạt tới trong hoạt động, được ý thức ngay từ đầu", "Định hướng cho từng hành động hay cả quá trình phấn đấu."], ["Mục đích gồm những loại nào?", "Mục đích gần và mục đích xa", "Hình thức tồn tại: dự định, chí hướng, viễn cảnh.", "Mục đích chính và mục đích phụ;Mục đích chung và mục đích riêng;Mục đích tái tạo và mục đích sáng tạo"], ["Viễn cảnh là gì?", "Tổng hòa những mục đích xa tốt đẹp, phản ánh ước vọng về tương lai", "Dự định là tập hợp mục đích gần và phương thức đạt tới chúng."], ["Chí hướng là gì?", "Những dự định chủ yếu mà con người quyết tâm biến thành hiện thực", "Là một hình thức tồn tại của mục đích."]], "Tính cách": [["Tính cách là gì?", "Thuộc tính tâm lý do sự kết hợp độc đáo các đặc trưng tâm lý điển hình, ổn định, biểu hiện sắc thái riêng về thái độ, hành vi", "Là thuộc tính tâm lý nhân cách của quân nhân."], ["Tính cách biểu hiện điều gì về mặt đạo đức?", "Bộ mặt đạo đức của quân nhân, quy định kiểu hành vi thường thấy", "Là sự hợp thành các phẩm chất xã hội cốt yếu của nhân cách."], ["Tính cách của quân nhân chủ yếu được tạo dựng bởi:", "Hệ thống thái độ, hành vi quen thuộc", "Không phải chủ yếu do bẩm sinh, di truyền."], ["Tính cách biểu thị sự thống nhất giữa:", "Hệ thống thái độ bên trong và hành vi bên ngoài mang tính ổn định", "Trước quan hệ với hiện thực, công việc và người khác."], ["Tính cách có ảnh hưởng lớn tới các thuộc tính nào?", "Xu hướng, khí chất, năng lực", "Tính cách còn chịu chi phối của thói quen hành vi."], ["Đặc điểm của tính cách quân nhân gồm:", "Bốn: phong phú, thuần nhất, độc đáo, cân bằng", "Mỗi đặc điểm nói lên một mặt của tính cách.", "Ba: phong phú, độc đáo, cân bằng;Hai: thuần nhất và cân bằng;Năm: phong phú, thuần nhất, độc đáo, cân bằng, linh hoạt"], ["Tính phong phú nói lên điều gì?", "Tính nhiều vẻ, đa dạng và sự thích ứng của thái độ, hành vi trong hoàn cảnh cụ thể", "Thể hiện trong các mối quan hệ cụ thể."], ["Tính thuần nhất nói lên điều gì?", "Thống nhất giữa thái độ và hành vi, lý trí và tình cảm, lời nói và việc làm", "Trong những tình huống, hoàn cảnh khác nhau."], ["Tính độc đáo biểu hiện ở:", "Sự khác biệt về nội dung và hình thức thể hiện tính cách so với người khác", "Mỗi quân nhân một sắc thái riêng."], ["Tính cân bằng nói lên điều gì?", "Khả năng cân nhắc, điều chỉnh thái độ, hành vi đúng mực; bình tĩnh, kiềm chế khi nóng giận", "Giữ được chủ động, sáng suốt khi ứng xử."], ["Cấu trúc tâm lý của tính cách gồm mấy nhóm nét?", "Hai nhóm", "Nhóm thái độ, hành vi trong hoạt động, giao tiếp và nhóm phẩm chất tâm lý.", "Một nhóm;Ba nhóm;Bốn nhóm"], ["Nhóm nét tính cách về thái độ, hành vi gồm các mối quan hệ nào?", "Với xã hội, lao động nghề nghiệp, người khác và bản thân", "Bốn mối quan hệ cơ bản."], ["Thái độ, hành vi đối với xã hội biểu hiện với ai?", "Tổ quốc XHCN, Đảng, Nhà nước, Quân đội và nhân dân", "Là nét tính cách đối với xã hội."], ["Thái độ, hành vi với lao động nghề nghiệp KTHKQS gồm:", "Yêu nghề, sẵn sàng nhận và hoàn thành nhiệm vụ, tận tâm tận lực, có ý thức kỷ luật", "Là những nét tích cực trong lao động."], ["Nét tính cách tích cực đối với người khác là:", "Vì tập thể, cởi mở, thẳng thắn, chân thành, trung thực, công bằng", "Ngược lại là ích kỷ, thô bạo, ba hoa, gian dối."], ["Nét tính cách tích cực đối với bản thân là:", "Nghiêm khắc với mình, thường xuyên tự giáo dục, tự trọng, khiêm tốn, làm chủ mình", "Là biểu hiện thái độ đúng với bản thân."], ["Nhóm nét tính cách thuộc các phẩm chất tâm lý gồm:", "Phẩm chất trí tuệ, cảm xúc - tình cảm và ý chí", "Ba mặt phẩm chất tâm lý của quân nhân."], ["Phẩm chất ý chí của quân nhân biểu hiện ở:", "Dũng cảm kiên quyết, độc lập tự chủ, kỷ luật, cần cù bền bỉ", "Trái lại là dao động, nản chí, ỷ lại."], ["Phẩm chất cảm xúc, tình cảm biểu hiện ở:", "Nhạy cảm xúc cảm, kiềm chế hoang mang, sợ hãi khi nguy hiểm; nhiệt tình, say mê", "Thể hiện khi gặp tình huống căng thẳng."], ["Phẩm chất trí tuệ biểu hiện ở:", "Nhanh nhạy, chính xác của nhận thức; tầm rộng, độ sâu của tư duy; sáng suốt giải quyết vấn đề", "Gồm cả sự rõ ràng, khúc triết khi diễn đạt."]], "Khí chất": [["Khí chất là gì?", "Thuộc tính tâm lý bền vững gắn với hoạt động thần kinh cấp cao, quy định động thái hoạt động tâm lý và hành vi", "Là hình thức độc đáo của tâm lý mỗi người."], ["Khí chất do yếu tố nào quy định?", "Đặc điểm hoạt động thần kinh cấp cao", "Nên có tính bền vững cao."], ["Động thái hoạt động tâm lý biểu hiện ở:", "Cường độ, tốc độ, nhịp độ hoạt động tâm lý", "Do khí chất quy định."], ["Cơ sở sinh lý của khí chất là hai quá trình thần kinh nào?", "Hưng phấn và ức chế", "Xét theo cường độ, tính cân bằng, độ linh hoạt."], ["Cường độ của hệ thần kinh là gì?", "Khả năng chịu đựng nhiều kích thích mạnh mà vẫn thiết lập phản xạ mới và duy trì phản xạ cũ", "Là một trong ba thuộc tính của quá trình thần kinh."], ["Tính cân bằng của hệ thần kinh là gì?", "Giữ cân bằng, tương xứng giữa hưng phấn và ức chế", "Một trạng thái lấn át trạng thái kia là mất cân bằng."], ["Tính linh hoạt của hệ thần kinh là gì?", "Mức độ dễ dàng, mau chóng chuyển từ hưng phấn sang ức chế hoặc ngược lại", "Là thuộc tính thứ ba của quá trình thần kinh."], ["Có mấy kiểu khí chất?", "Bốn: hoạt, trầm, nóng, ưu tư", "Mỗi kiểu ứng với một tổ hợp cường độ, cân bằng, linh hoạt.", "Hai: hoạt và trầm;Ba: hoạt, trầm, nóng;Sáu kiểu khí chất"], ["Khí chất hoạt có đặc điểm thần kinh nào?", "Mạnh, cân bằng, linh hoạt", "Phản ứng nhanh, dễ thích ứng.", "Mạnh, cân bằng, ít linh hoạt;Mạnh, không cân bằng, linh hoạt;Yếu, không cân bằng, ít linh hoạt"], ["Khí chất trầm có đặc điểm thần kinh nào?", "Mạnh, cân bằng, ít linh hoạt", "Điềm tĩnh, kiên trì nhưng kém linh hoạt.", "Mạnh, cân bằng, linh hoạt;Mạnh, không cân bằng, linh hoạt;Yếu, không cân bằng, ít linh hoạt"], ["Khí chất nóng có đặc điểm thần kinh nào?", "Mạnh, không cân bằng, linh hoạt", "Phản ứng nhanh, mạnh, dễ bị kích động.", "Mạnh, cân bằng, linh hoạt;Mạnh, cân bằng, ít linh hoạt;Yếu, không cân bằng, ít linh hoạt"], ["Khí chất ưu tư có đặc điểm thần kinh nào?", "Yếu, không cân bằng, ít linh hoạt", "Kín đáo, thận trọng, hay lo lắng.", "Mạnh, cân bằng, linh hoạt;Mạnh, cân bằng, ít linh hoạt;Mạnh, không cân bằng, linh hoạt"], ["Ưu điểm của khí chất hoạt là:", "Phản ứng nhanh, dễ thích ứng, hoạt bát, hăng hái, sáng tạo, cải tiến kỹ thuật", "Dễ thiết lập quan hệ giao tiếp."], ["Nhược điểm của khí chất hoạt là:", "Dễ hấp tấp, bỏ qua sai sót KTHK, không chịu được hoạt động đơn điệu kéo dài", "Thiếu kiên trì trong sửa chữa KTHK."], ["Khí chất trầm còn được gọi là:", "Khí chất điềm đạm", "Bình thản, điềm tĩnh, làm việc gì chắc việc ấy."], ["Nhược điểm của khí chất trầm là:", "Diễn biến tâm lý chậm, phản ứng chậm, khó thích nghi khi tình huống thay đổi nhanh", "Chậm thiết lập giao lưu với người mới."], ["Nhược điểm của khí chất nóng là:", "Dễ nản chí khi thất bại, hay bị kích động, khó kiềm chế, quyết đoán thiếu chín chắn", "Giao tiếp dễ nổi nóng, vấp váp."], ["Ưu điểm của khí chất ưu tư trong công việc là:", "Kiên trì, nhẫn nại, chịu được công việc đơn điệu, kéo dài; tình cảm sâu sắc, bền vững", "Nhược điểm là hay lo lắng, rụt rè, dễ cô độc."], ["Nhận định đúng về các kiểu khí chất là:", "Mỗi loại có mặt mạnh và hạn chế, không loại nào hoàn toàn tốt hay xấu", "Được giáo dục, rèn luyện và phân công phù hợp thì kiểu nào cũng thành quân nhân tốt."], ["Ý nghĩa thực tiễn của việc nghiên cứu khí chất là:", "Giáo dục hạn chế nhược điểm, tổ chức hoạt động rèn luyện, phân công nhiệm vụ phù hợp từng người", "Biên chế, giao nhiệm vụ theo khí chất để hiệu quả."]], "Năng lực": [["Năng lực là gì?", "Tổng hợp phẩm chất tâm lý và sinh lý đáp ứng yêu cầu hoạt động nhất định, giúp nhanh thành thạo, đạt kết quả cao", "Là khái niệm trọng tâm của phần IV."], ["Năng lực biểu hiện ở đâu?", "Hiệu quả, năng suất của hoạt động", "Năng lực chính là hiệu quả hoạt động."], ["Năng lực luôn gắn liền với:", "Một hoạt động cụ thể", "Chỉ khi hoạt động, chủ thể mới biến kinh nghiệm thành năng lực."], ["Thuộc tính chủ đạo tạo nên năng lực của nhân viên KTHK là:", "Sự thuần thục kỹ xảo, kỹ năng hoạt động nghề nghiệp KTHK", "Cùng kiến thức chuyên môn và phương pháp tư duy."], ["Dựa vào phân công lao động xã hội, năng lực chia thành:", "Năng lực chung và năng lực riêng", "Quan hệ chặt chẽ, tạo điều kiện cho nhau phát triển.", "Năng lực tái tạo và năng lực sáng tạo;Thiên hướng và năng khiếu;Năng khiếu và tài năng"], ["Năng lực chung là gì?", "Năng lực giúp mọi lĩnh vực nhanh thành thạo, hiệu quả cao như quan sát, trí tuệ, vận động", "Ví dụ: quan sát, trí tuệ, biểu cảm, vận động."], ["Năng lực riêng là gì?", "Năng lực đáp ứng cho một loại hoạt động nhất định", "Giúp thành thạo, hiệu quả cao trong lĩnh vực đó."], ["Dựa vào mức độ sáng tạo, năng lực chia thành:", "Năng lực tái tạo và năng lực sáng tạo", "Hai loại này không tách rời nhau.", "Năng lực chung và năng lực riêng;Thiên hướng và năng khiếu;Năng khiếu và tài năng"], ["Năng lực tái tạo giúp quân nhân:", "Nhanh chóng biến kinh nghiệm người khác thành của mình, hành động theo mẫu nhanh, chính xác", "Khác với năng lực sáng tạo."], ["Năng lực sáng tạo đảm bảo cho quân nhân:", "Tìm ra cái mới trên cơ sở chế biến kinh nghiệm cũ, đạt hiệu suất và chất lượng cao", "Trong sáng tạo có yếu tố tái tạo."], ["Quan hệ giữa năng lực tái tạo và sáng tạo là:", "Không tách rời, mỗi loại chứa yếu tố của loại kia", "Tái tạo cũng bao hàm ít nhiều yếu tố sáng tạo."], ["Thiên hướng là gì?", "Trình độ biểu hiện sớm của năng lực, hình thành trên cơ sở tố chất gặp điều kiện phù hợp", "Khi quân nhân có tố chất bẩm sinh phù hợp và cảm thấy hứng thú."], ["Năng khiếu là gì?", "Toàn bộ phẩm chất làm quân nhân say mê và đạt kết quả nổi trội so với người cùng điều kiện", "Là một trình độ biểu hiện của năng lực."], ["Tài năng là gì?", "Trình độ cao của năng lực, đạt thành tích lớn, kết quả độc đáo, mới mẻ, sáng tạo cao", "Cao hơn thiên hướng và năng khiếu."], ["Có mấy yếu tố quy định sự hình thành, phát triển năng lực?", "Ba yếu tố", "Bẩm sinh di truyền; giáo dục, đào tạo và điều kiện XH-LS; hoạt động thực tiễn.", "Hai yếu tố;Bốn yếu tố;Năm yếu tố"], ["Yếu tố bẩm sinh, di truyền giữ vai trò gì với năng lực?", "Tiền đề vật chất", "Là mặt thể chất, hệ thần kinh phù hợp chuẩn đào tạo.", "Quyết định trực tiếp;Quan trọng hàng đầu;Không có vai trò"], ["Yếu tố giáo dục, đào tạo và điều kiện XH-LS có ý nghĩa:", "Quan trọng hàng đầu đối với sự hình thành, phát triển năng lực", "Hình thành năng lực phụ thuộc lớn vào lĩnh hội kinh nghiệm lịch sử.", "Tiền đề vật chất;Quyết định trực tiếp;Chỉ mang tính bổ trợ"], ["Yếu tố hoạt động thực tiễn giữ vai trò gì với năng lực?", "Quyết định trực tiếp", "Thiếu yếu tố nào trong ba yếu tố cũng không hình thành được năng lực.", "Tiền đề vật chất;Quan trọng hàng đầu;Không đáng kể"], ["Giáo dục, đào tạo có chức năng gì với năng lực?", "Chuyển tải năng lực nhân loại thành năng lực cá nhân, phát hiện bồi dưỡng thiên hướng, năng khiếu, tài năng", "Tránh tình trạng ngồi nhầm lớp, nhầm trường."], ["Ý nghĩa thực tiễn của yếu tố hoạt động thực tiễn là:", "Phát hiện sớm, đúng năng lực; bồi dưỡng năng lực KTHKQS; tạo điều kiện và động viên tự rèn luyện", "Đào tạo, bồi dưỡng năng lực chuyên môn nghề nghiệp."]]};
+(function(){var D=DATA["Tâm lý học quân sự"],n=0;
+ Object.keys(FACTS).forEach(function(t){var L=FACTS[t];
+  L.forEach(function(f,i){var o=f[3]?f[3].split(";"):[],k=1;
+   while(o.length<3&&k<60){var c=L[(i+k*7)%L.length][1];k++;if(c!==f[1]&&o.indexOf(c)<0)o.push(c)}
+   var p=(i+n)%4;o.splice(p,0,f[1]);D.q.push([t,f[0],o,p,f[2]||"Nội dung trong bài giảng Bài 4."]);n++})})})();
+
+
+// ===== TRẠNG THÁI =====
+var KEY="oncau_tlhqs_b4_v1",st={ans:{}};
+try{var raw=localStorage.getItem(KEY);if(raw)st=JSON.parse(raw)||{ans:{}}}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}
+var subj=Object.keys(DATA)[0],mode="topic",topic=null,run=null,$=function(i){return document.getElementById(i)};
+var MODES=[["topic","📚","Luyện theo chủ đề","Chọn chủ đề"],["mock","⏱️","Thi thử","5 câu ngẫu nhiên"],["review","🔁","Ôn lại câu sai","Câu cần ôn"],["list","📋","Xem danh sách","Toàn bộ câu hỏi"]];
+var ICO=["🧭","💎","🌡️","🚀","🧠","🔍"];
+var PAL=["b","o","g","p","r","y"],TP=["b","r","y","g","p","o"];
+function par(k){return PAL[k%6]}
+function tpar(k){return TP[k%6]}
+function tk(t){var k=DATA[subj].topics.indexOf(t);return k<0?0:k}
+function L(k){return String.fromCharCode(65+k)}
+function qs(){return DATA[subj].q}
+function id(i){return subj+"|"+i}
+function a(i){return st.ans[id(i)]}
+function wrongIdx(){return qs().map(function(_,i){return i}).filter(function(i){return a(i)&&!a(i).ok})}
+function esc(s){return String(s).replace(/[&<>]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;"}[c]})}
+function shuffle(x){x=x.slice();for(var i=x.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=x[i];x[i]=x[j];x[j]=t}return x}
+function stats(){
+  var all=qs().map(function(_,i){return a(i)}).filter(Boolean),ok=all.filter(function(x){return x.ok}).length;
+  $("sDone").textContent=all.length;
+  $("sRate").textContent=(all.length?Math.round(ok/all.length*100):0)+"%";
+  $("sWrong").textContent=wrongIdx().length;
+  $("prog").style.width=(all.length/qs().length*100)+"%";
+}
+function head(){
+  $("subjects").innerHTML=Object.keys(DATA).map(function(s){return '<button class="tab" data-s="'+esc(s)+'">🧠 '+esc(s)+'</button>'}).join("");
+  $("modes").innerHTML=MODES.map(function(m,k){return '<button class="mode '+par(k)+(m[0]===mode?' on':'')+'" data-m="'+m[0]+'"><span class="tile">'+m[1]+'</span><span><b>'+m[2]+'</b><small>'+m[3]+'</small></span></button>'}).join("");
+}
+function setMode(m){mode=m;run=null;head();render()}
+function startRun(x){run={q:x,pos:0,score:0,done:false,picked:null}}
+function render(){
+  stats();var v=$("view");
+  if(mode==="list")return list(v);
+  if(!run){
+    if(mode==="topic")return pickTopic(v);
+    if(mode==="mock")startRun(shuffle(qs().map(function(_,i){return i})).slice(0,5));
+    else{var w=wrongIdx();if(!w.length){v.innerHTML='<div class="panel empty">🎉 Chưa có câu sai nào cần ôn lại. Hãy luyện thêm ở chế độ khác nhé.</div>';return}startRun(shuffle(w))}
+  }
+  question(v);
+}
+function pickTopic(v){
+  v.innerHTML='<div class="panel"><p class="hint">Chọn một chủ đề để bắt đầu luyện</p>'+DATA[subj].topics.map(function(t,k){
+    var ix=qs().map(function(_,i){return i}).filter(function(i){return qs()[i][0]===t}),d=ix.filter(function(i){return a(i)}).length;
+    return '<button class="tc '+tpar(k)+'" data-t="'+esc(t)+'"><span class="tile">'+ICO[k%ICO.length]+'</span><span><b>'+esc(t)+'</b><small>'+d+'/'+ix.length+' câu đã làm</small></span><span class="pill '+tpar(k)+'">'+ix.length+' CÂU</span></button>'}).join("")+'</div>';
+}
+function question(v){
+  if(run.done){
+    var pct=Math.round(run.score/run.q.length*100);
+    v.innerHTML='<div class="panel res"><span class="pill">KẾT QUẢ</span><div class="big">'+(pct>=80?"🏆":pct>=50?"👍":"💪")+'</div><b class="num">'+run.score+'/'+run.q.length+'</b><p>Đúng '+pct+'%</p><button class="go" id="again">Làm lại</button><button class="go alt" id="back">'+(mode==="topic"?"Chọn chủ đề khác":"Về đầu trang")+'</button></div>';
+    return;
+  }
+  var i=run.q[run.pos],q=qs()[i],p=run.picked,k0=tk(q[0]);
+  var h='<div class="panel"><div class="meta"><span class="pill '+tpar(k0)+'">'+ICO[k0%ICO.length]+' '+esc(q[0])+'</span><span>Câu '+(run.pos+1)+'/'+run.q.length+'</span></div><p class="q">'+esc(q[1])+'</p>';
+  q[2].forEach(function(o,k){
+    var c="";if(p!==null){if(k===q[3])c=" ok";else if(k===p)c=" no"}
+    h+='<button class="opt '+par(k)+c+'" data-o="'+k+'"'+(p!==null?" disabled":"")+'><span class="lt">'+L(k)+'</span><span>'+esc(o)+'</span></button>';
+  });
+  if(p!==null){
+    var g=p===q[3];
+    h+='<div class="exp '+(g?'good':'bad')+'"><b>'+(g?'✅ Chính xác!':'❌ Chưa đúng. Đáp án đúng: '+L(q[3])+'. '+esc(q[2][q[3]]))+'</b><span class="pill o">GIẢI THÍCH</span><p>'+esc(q[4])+'</p></div>';
+    h+='<button class="go" id="next">'+(run.pos+1<run.q.length?"Câu tiếp theo":"Xem kết quả")+'</button>';
+  }
+  v.innerHTML=h+'</div>';
+}
+function list(v){
+  v.innerHTML='<div class="panel"><p class="hint">'+qs().length+' câu hỏi. Chạm vào một câu để xem đáp án.</p>'+qs().map(function(q,i){
+    var r=a(i),t=r?(r.ok?'<span class="pill g">ĐÃ ĐÚNG</span>':'<span class="pill r">CẦN ÔN</span>'):"";
+    return '<details class="li"><summary>'+(i+1)+'. '+esc(q[1])+t+'</summary><small>'+esc(q[0])+'</small>'+q[2].map(function(o,k){return '<div>'+L(k)+'. '+(k===q[3]?'<em>'+esc(o)+'</em>':esc(o))+'</div>'}).join("")+'<small>'+esc(q[4])+'</small></details>';
+  }).join("")+'</div>';
+}
+document.addEventListener("click",function(e){
+  var b=e.target.closest("button");if(!b)return;
+  if(b.dataset.s){subj=b.dataset.s;setMode(mode)}
+  else if(b.dataset.m)setMode(b.dataset.m);
+  else if(b.dataset.t){topic=b.dataset.t;startRun(qs().map(function(_,i){return i}).filter(function(i){return qs()[i][0]===topic}));render()}
+  else if(b.dataset.o!==undefined&&run&&run.picked===null){
+    var k=+b.dataset.o,i=run.q[run.pos],ok=k===qs()[i][3];
+    run.picked=k;if(ok)run.score++;
+    st.ans[id(i)]={ok:ok};save();render();
+  }
+  else if(b.id==="next"){run.pos++;run.picked=null;if(run.pos>=run.q.length)run.done=true;render()}
+  else if(b.id==="again"){var s;if(mode==="topic")s=run.q.slice();else if(mode==="mock")s=qs().map(function(_,i){return i}).slice();else{s=wrongIdx();if(!s.length){run=null;return render()}}
+    s=shuffle(s);if(mode==="mock")s=s.slice(0,5);startRun(s);render()}
+  else if(b.id==="back"){run=null;if(mode==="topic")topic=null;render()}
+  else if(b.id==="reset"){if(b.dataset.arm){st={ans:{}};save();run=null;b.textContent="Xóa toàn bộ tiến độ";delete b.dataset.arm;render()}else{b.dataset.arm=1;b.textContent="Chạm lần nữa để xác nhận xóa"}}
+});
+head();render();
+</script>
+</body>
+</html>
